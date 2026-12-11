@@ -8,7 +8,7 @@
         "Per-user install, no administrator rights. The host-app component adds the Start-menu shortcut and autostart.",
         "Roll back with: scoop reset atalaya-broker@<previous version>"
     ],
-    "url": "https://get.atalaya.network/pkg/atalaya-broker/0.1.0/atalaya-broker-0.1.0.zip",
+    "url": "https://atalaya-downloads.mathias-6db.workers.dev/pkg/atalaya-broker/0.1.0/atalaya-broker-0.1.0.zip",
     "hash": "79e8f08201633230617dff1146df14d245f5be5a9a083000e48968c1bb44035f",
     "bin": [
         "bin\\atalaya-host.exe"
