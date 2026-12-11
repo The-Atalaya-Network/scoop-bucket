@@ -1,5 +1,5 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Atalaya broker: host runtime, installer components and the host app.",
     "homepage": "https://github.com/The-Atalaya-Network/broker.atalaya.network",
     "license": "Proprietary",
@@ -8,8 +8,8 @@
         "Per-user install, no administrator rights. The host-app component adds the Start-menu shortcut and autostart.",
         "Roll back with: scoop reset atalaya-broker@<previous version>"
     ],
-    "url": "https://atalaya-downloads.mathias-6db.workers.dev/pkg/atalaya-broker/0.1.0/atalaya-broker-0.1.0.zip",
-    "hash": "79e8f08201633230617dff1146df14d245f5be5a9a083000e48968c1bb44035f",
+    "url": "https://atalaya-downloads.mathias-6db.workers.dev/pkg/atalaya-broker/0.2.0/atalaya-broker-0.2.0.zip",
+    "hash": "174a7a25030806c550beeca0a68c740bc6252591fdb82079d6990de2eb0b22d3",
     "bin": [
         "bin\\atalaya-host.exe"
     ],
